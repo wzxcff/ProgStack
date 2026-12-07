@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "date": "2026-01-15",
+    "amount_in_kopecks": 12000,
+    "category": "study",
+    "description": "bought a pc"
+  }
+]
